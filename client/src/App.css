@@ -1,0 +1,327 @@
+/* NerdOptimize AI Overview Tracker - Global Styles */
+
+/* CSS Variables - NerdOptimize Brand Colors */
+:root {
+  --navy-black: #1d252d;
+  --calming-blue: #4d62a7;
+  --smoky-cloud: #dfe6ef;
+  --eggshells: #d9d4c8;
+  
+  /* Secondary colors */
+  --nerd-red: #bf415c;
+  --nerd-yellow: #e8cb5a;
+  --nerd-green: #add099;
+  --nerd-orange: #f7991a;
+  --nerd-teal: #44a2a5;
+  
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  
+  /* Border radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  
+  /* Transitions */
+  --transition-speed: 300ms;
+}
+
+/* App Container */
+.app-container {
+  min-height: 100vh;
+  background-color: var(--navy-black);
+}
+
+/* Main Content Area */
+.main-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+@media (min-width: 768px) {
+  .main-content {
+    padding: 3rem 2rem;
+  }
+}
+
+/* Typography Enhancements */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--calming-blue);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+p {
+  line-height: 1.75;
+  color: var(--smoky-cloud);
+}
+
+/* Links */
+a {
+  color: var(--calming-blue);
+  text-decoration: none;
+  transition: all var(--transition-speed);
+}
+
+a:hover {
+  color: #5d72b7;
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* Card Hover Effect */
+.card-hover {
+  transition: all var(--transition-speed);
+}
+
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(77, 98, 167, 0.2);
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: var(--smoky-cloud);
+  opacity: 0.8;
+}
+
+/* Error State */
+.error-state {
+  background-color: rgba(191, 65, 92, 0.1);
+  border: 1px solid var(--nerd-red);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  color: var(--nerd-red);
+}
+
+/* Success State */
+.success-state {
+  background-color: rgba(173, 208, 153, 0.1);
+  border: 1px solid var(--nerd-green);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  color: var(--nerd-green);
+}
+
+/* Code Blocks */
+code, pre {
+  font-family: 'Courier New', monospace;
+  background-color: rgba(223, 230, 239, 0.1);
+  padding: 0.2rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+pre {
+  padding: 1rem;
+  overflow-x: auto;
+}
+
+/* Responsive Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(223, 230, 239, 0.2);
+}
+
+th {
+  color: var(--calming-blue);
+  font-weight: 600;
+}
+
+/* Loading Skeleton */
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    rgba(223, 230, 239, 0.1) 25%,
+    rgba(223, 230, 239, 0.2) 50%,
+    rgba(223, 230, 239, 0.1) 75%
+  );
+  background-size: 200% 100%;
+  animation: loading 1.5s ease-in-out infinite;
+}
+
+@keyframes loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Citation Highlight */
+.highlight-citation {
+  animation: highlightPulse 2s ease-in-out;
+  background-color: rgba(77, 98, 167, 0.2);
+  border-radius: 4px;
+}
+
+@keyframes highlightPulse {
+  0%, 100% {
+    background-color: rgba(77, 98, 167, 0.2);
+  }
+  50% {
+    background-color: rgba(77, 98, 167, 0.4);
+  }
+}
+
+/* Reference Card Highlight */
+.reference-highlighted {
+  border-color: var(--calming-blue) !important;
+  border-width: 4px !important;
+  box-shadow: 0 0 0 2px rgba(77, 98, 167, 0.3) !important;
+  transform: scale(1.02);
+  transition: all 0.3s ease;
+}
+
+/* Pulse animation for highlighted references */
+@keyframes pulseHighlight {
+  0% {
+    box-shadow: 0 0 0 0 rgba(77, 98, 167, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(77, 98, 167, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(77, 98, 167, 0);
+  }
+}
+
+/* Ensure reference cards can expand to show full content */
+.reference-card {
+  min-height: fit-content;
+  height: auto;
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar for sidebar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(223, 230, 239, 0.3);
+  border-radius: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #4d62a7;
+  border-radius: 3px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #5d72b7;
+}
+
+/* Ensure snippets display fully without truncation - FORCE NO TRUNCATION */
+.reference-snippet,
+.reference-snippet p,
+[class*="snippet"] p,
+p[class*="text-gray-600"] {
+  max-height: none !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+  display: block !important;
+  white-space: normal !important;
+  word-wrap: break-word !important;
+  overflow-wrap: break-word !important;
+  -webkit-line-clamp: none !important;
+  line-clamp: none !important;
+  -webkit-box-orient: unset !important;
+  box-orient: unset !important;
+}
+
+/* Remove any line-clamp from reference cards */
+.reference-card p,
+.reference-card div,
+a[class*="bg-white"] p {
+  -webkit-line-clamp: none !important;
+  line-clamp: none !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
+
+/* Enhanced highlight for better UX visibility */
+.reference-highlighted-card {
+  position: relative;
+  z-index: 10;
+}
+
+.reference-highlighted-card::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(135deg, rgba(77, 98, 167, 0.1), rgba(77, 98, 167, 0.05));
+  border-radius: 12px;
+  z-index: -1;
+  animation: highlightGlow 2s ease-in-out infinite;
+}
+
+@keyframes highlightGlow {
+  0%, 100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+/* Responsive Utilities */
+@media (max-width: 640px) {
+  .hide-mobile {
+    display: none;
+  }
+}
+
+@media (min-width: 641px) {
+  .show-mobile {
+    display: none;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .no-print {
+    display: none;
+  }
+  
+  body {
+    background: white;
+    color: black;
+  }
+}
+

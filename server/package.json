@@ -1,0 +1,35 @@
+{
+  "name": "nerdoptimize-ai-overview-server",
+  "version": "1.0.0",
+  "description": "Express server for NerdOptimize AI Overview Tracker - Proxy for SerpAPI",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "express",
+    "serpapi",
+    "ai-overview",
+    "nerdoptimize"
+  ],
+  "author": "NerdOptimize",
+  "license": "ISC",
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2",
+    "puppeteer": "^24.33.0",
+    "serpapi": "^2.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
